@@ -51,7 +51,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "games": {
     "0022600211": {
@@ -8555,6 +8556,58 @@
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
       "updated_at": "2026-12-04T08:30:08.360Z"
+    },
+    "0022601201": {
+      "game_id": "0022601201",
+      "official_date": "2026-12-05",
+      "beijing_date": "2026-12-06",
+      "start_utc": "2026-12-06T00:30:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "7:30 pm ET",
+      "home": {
+        "team_id": "1610612765",
+        "name": "Pistons",
+        "city": "Detroit",
+        "tricode": "DET",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612738",
+        "name": "Celtics",
+        "city": "Boston",
+        "tricode": "BOS",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-04T17:19:11.366Z"
+    },
+    "0022601204": {
+      "game_id": "0022601204",
+      "official_date": "2026-12-05",
+      "beijing_date": "2026-12-06",
+      "start_utc": "2026-12-06T03:00:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "10:00 pm ET",
+      "home": {
+        "team_id": "1610612757",
+        "name": "Trail Blazers",
+        "city": "Portland",
+        "tricode": "POR",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612763",
+        "name": "Grizzlies",
+        "city": "Memphis",
+        "tricode": "MEM",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-04T17:19:11.366Z"
     }
   },
   "sync": {
