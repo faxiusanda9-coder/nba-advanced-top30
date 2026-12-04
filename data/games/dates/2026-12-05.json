@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "game_count": 2,
+  "final_count": 0,
+  "complete": false,
+  "state": "incomplete",
+  "games": [
+    {
+      "game_id": "0022601202",
+      "official_date": "2026-12-04",
+      "beijing_date": "2026-12-05",
+      "start_utc": "2026-12-05T00:00:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "7:00 pm ET",
+      "home": {
+        "team_id": "1610612737",
+        "name": "Hawks",
+        "city": "Atlanta",
+        "tricode": "ATL",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612755",
+        "name": "76ers",
+        "city": "Philadelphia",
+        "tricode": "PHI",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-04T08:30:08.360Z"
+    },
+    {
+      "game_id": "0022601203",
+      "official_date": "2026-12-04",
+      "beijing_date": "2026-12-05",
+      "start_utc": "2026-12-05T02:30:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "9:30 pm ET",
+      "home": {
+        "team_id": "1610612742",
+        "name": "Mavericks",
+        "city": "Dallas",
+        "tricode": "DAL",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612759",
+        "name": "Spurs",
+        "city": "San Antonio",
+        "tricode": "SAS",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-04T08:30:08.360Z"
+    }
+  ],
+  "last_updated_at": "2026-12-04T08:30:08.360Z"
+}
