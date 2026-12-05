@@ -8511,25 +8511,25 @@
       "beijing_date": "2026-12-05",
       "start_utc": "2026-12-05T00:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "7:00 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612737",
         "name": "Hawks",
         "city": "Atlanta",
         "tricode": "ATL",
-        "score": null
+        "score": 107
       },
       "away": {
         "team_id": "1610612755",
         "name": "76ers",
         "city": "Philadelphia",
         "tricode": "PHI",
-        "score": null
+        "score": 98
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-04T08:30:08.360Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-05T07:29:03.503Z",
+      "updated_at": "2026-12-05T07:29:03.503Z"
     },
     "0022601203": {
       "game_id": "0022601203",
@@ -8537,25 +8537,25 @@
       "beijing_date": "2026-12-05",
       "start_utc": "2026-12-05T02:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "9:30 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612742",
         "name": "Mavericks",
         "city": "Dallas",
         "tricode": "DAL",
-        "score": null
+        "score": 122
       },
       "away": {
         "team_id": "1610612759",
         "name": "Spurs",
         "city": "San Antonio",
         "tricode": "SAS",
-        "score": null
+        "score": 129
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-04T08:30:08.360Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-05T07:29:03.503Z",
+      "updated_at": "2026-12-05T07:29:03.503Z"
     },
     "0022601201": {
       "game_id": "0022601201",
