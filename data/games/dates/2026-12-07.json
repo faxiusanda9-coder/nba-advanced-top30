@@ -13,25 +13,25 @@
       "beijing_date": "2026-12-07",
       "start_utc": "2026-12-06T20:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "3:30 pm ET",
+      "status": "live",
+      "status_text": "2nd Qtr             ",
       "home": {
         "team_id": "1610612745",
         "name": "Rockets",
         "city": "Houston",
         "tricode": "HOU",
-        "score": null
+        "score": 43
       },
       "away": {
         "team_id": "1610612756",
         "name": "Suns",
         "city": "Phoenix",
         "tricode": "PHX",
-        "score": null
+        "score": 30
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-05T16:30:25.724Z"
+      "updated_at": "2026-12-06T21:27:09.986Z"
     },
     {
       "game_id": "0022601206",
@@ -190,5 +190,5 @@
       "updated_at": "2026-12-05T16:30:25.724Z"
     }
   ],
-  "last_updated_at": "2026-12-05T16:30:25.724Z"
+  "last_updated_at": "2026-12-06T21:27:09.986Z"
 }

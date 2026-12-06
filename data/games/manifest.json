@@ -53,7 +53,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "games": {
     "0022600211": {
@@ -8616,25 +8617,25 @@
       "beijing_date": "2026-12-07",
       "start_utc": "2026-12-06T20:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "3:30 pm ET",
+      "status": "live",
+      "status_text": "2nd Qtr             ",
       "home": {
         "team_id": "1610612745",
         "name": "Rockets",
         "city": "Houston",
         "tricode": "HOU",
-        "score": null
+        "score": 43
       },
       "away": {
         "team_id": "1610612756",
         "name": "Suns",
         "city": "Phoenix",
         "tricode": "PHX",
-        "score": null
+        "score": 30
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-05T16:30:25.724Z"
+      "updated_at": "2026-12-06T21:27:09.986Z"
     },
     "0022601206": {
       "game_id": "0022601206",
@@ -8791,6 +8792,110 @@
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
       "updated_at": "2026-12-05T16:30:25.724Z"
+    },
+    "0022601212": {
+      "game_id": "0022601212",
+      "official_date": "2026-12-07",
+      "beijing_date": "2026-12-08",
+      "start_utc": "2026-12-08T00:00:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "7:00 pm ET",
+      "home": {
+        "team_id": "1610612754",
+        "name": "Pacers",
+        "city": "Indiana",
+        "tricode": "IND",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612748",
+        "name": "Heat",
+        "city": "Miami",
+        "tricode": "MIA",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-06T21:27:09.986Z"
+    },
+    "0022601213": {
+      "game_id": "0022601213",
+      "official_date": "2026-12-07",
+      "beijing_date": "2026-12-08",
+      "start_utc": "2026-12-08T00:30:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "7:30 pm ET",
+      "home": {
+        "team_id": "1610612761",
+        "name": "Raptors",
+        "city": "Toronto",
+        "tricode": "TOR",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612766",
+        "name": "Hornets",
+        "city": "Charlotte",
+        "tricode": "CHA",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-06T21:27:09.986Z"
+    },
+    "0022601214": {
+      "game_id": "0022601214",
+      "official_date": "2026-12-07",
+      "beijing_date": "2026-12-08",
+      "start_utc": "2026-12-08T01:00:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "8:00 pm ET",
+      "home": {
+        "team_id": "1610612741",
+        "name": "Bulls",
+        "city": "Chicago",
+        "tricode": "CHI",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612751",
+        "name": "Nets",
+        "city": "Brooklyn",
+        "tricode": "BKN",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-06T21:27:09.986Z"
+    },
+    "0022601215": {
+      "game_id": "0022601215",
+      "official_date": "2026-12-07",
+      "beijing_date": "2026-12-08",
+      "start_utc": "2026-12-08T01:00:00.000Z",
+      "game_type": "regular",
+      "status": "scheduled",
+      "status_text": "8:00 pm ET",
+      "home": {
+        "team_id": "1610612740",
+        "name": "Pelicans",
+        "city": "New Orleans",
+        "tricode": "NOP",
+        "score": null
+      },
+      "away": {
+        "team_id": "1610612744",
+        "name": "Warriors",
+        "city": "Golden State",
+        "tricode": "GSW",
+        "score": null
+      },
+      "boxscore_state": "not_due",
+      "boxscore_fetched_at": null,
+      "updated_at": "2026-12-06T21:27:09.986Z"
     }
   },
   "sync": {
