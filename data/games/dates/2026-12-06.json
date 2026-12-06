@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "timezone": "Asia/Shanghai",
   "game_count": 2,
-  "final_count": 0,
+  "final_count": 1,
   "complete": false,
   "state": "incomplete",
   "games": [
@@ -13,25 +13,25 @@
       "beijing_date": "2026-12-06",
       "start_utc": "2026-12-06T00:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "7:30 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612765",
         "name": "Pistons",
         "city": "Detroit",
         "tricode": "DET",
-        "score": null
+        "score": 103
       },
       "away": {
         "team_id": "1610612738",
         "name": "Celtics",
         "city": "Boston",
         "tricode": "BOS",
-        "score": null
+        "score": 117
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-04T17:19:11.366Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-06T03:45:53.728Z",
+      "updated_at": "2026-12-06T03:45:53.728Z"
     },
     {
       "game_id": "0022601204",
@@ -39,26 +39,26 @@
       "beijing_date": "2026-12-06",
       "start_utc": "2026-12-06T03:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "10:00 pm ET",
+      "status": "live",
+      "status_text": "Start of 2nd Qtr    ",
       "home": {
         "team_id": "1610612757",
         "name": "Trail Blazers",
         "city": "Portland",
         "tricode": "POR",
-        "score": null
+        "score": 23
       },
       "away": {
         "team_id": "1610612763",
         "name": "Grizzlies",
         "city": "Memphis",
         "tricode": "MEM",
-        "score": null
+        "score": 19
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-04T17:19:11.366Z"
+      "updated_at": "2026-12-06T03:45:53.728Z"
     }
   ],
-  "last_updated_at": "2026-12-04T17:19:11.366Z"
+  "last_updated_at": "2026-12-06T03:45:53.728Z"
 }
