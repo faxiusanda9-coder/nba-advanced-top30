@@ -216,7 +216,7 @@
           "minutes": "15:53",
           "stats": {
             "points": 8,
-            "rebounds": 8,
+            "rebounds": 9,
             "assists": 1,
             "steals": 0,
             "blocks": 1,
@@ -226,14 +226,14 @@
             "three_pointers_attempted": 0,
             "free_throws_made": 2,
             "free_throws_attempted": 2,
-            "offensive_rebounds": 5,
+            "offensive_rebounds": 6,
             "defensive_rebounds": 3,
-            "turnovers": 1,
+            "turnovers": 2,
             "personal_fouls": 0,
             "plus_minus": 4
           },
           "gmsc": {
-            "value": 11.2,
+            "value": 10.9,
             "status": "calculated",
             "formula_version": "hollinger-game-score-v1"
           }
@@ -643,7 +643,7 @@
             "points": 1,
             "rebounds": 7,
             "assists": 1,
-            "steals": 0,
+            "steals": 1,
             "blocks": 2,
             "field_goals_made": 0,
             "field_goals_attempted": 5,
@@ -658,7 +658,7 @@
             "plus_minus": -11
           },
           "gmsc": {
-            "value": -0.1,
+            "value": 0.9,
             "status": "calculated",
             "formula_version": "hollinger-game-score-v1"
           }
@@ -705,7 +705,7 @@
           "minutes": "32:10",
           "stats": {
             "points": 16,
-            "rebounds": 2,
+            "rebounds": 1,
             "assists": 7,
             "steals": 1,
             "blocks": 0,
@@ -716,13 +716,13 @@
             "free_throws_made": 3,
             "free_throws_attempted": 3,
             "offensive_rebounds": 0,
-            "defensive_rebounds": 2,
+            "defensive_rebounds": 1,
             "turnovers": 8,
             "personal_fouls": 3,
             "plus_minus": -4
           },
           "gmsc": {
-            "value": 7.3,
+            "value": 7,
             "status": "calculated",
             "formula_version": "hollinger-game-score-v1"
           }
@@ -1150,7 +1150,7 @@
   "source": {
     "provider": "NBA CDN LiveData",
     "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022601209.json",
-    "fetched_at": "2026-12-07T02:48:42.583Z"
+    "fetched_at": "2026-12-07T12:59:19.056Z"
   },
   "completeness": {
     "status": "complete",
