@@ -8826,25 +8826,25 @@
       "beijing_date": "2026-12-08",
       "start_utc": "2026-12-08T00:30:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "4th Qtr             ",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612761",
         "name": "Raptors",
         "city": "Toronto",
         "tricode": "TOR",
-        "score": 98
+        "score": 117
       },
       "away": {
         "team_id": "1610612766",
         "name": "Hornets",
         "city": "Charlotte",
         "tricode": "CHA",
-        "score": 93
+        "score": 111
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-08T02:53:15.513Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-08T14:08:17.644Z",
+      "updated_at": "2026-12-08T14:08:17.644Z"
     },
     "0022601214": {
       "game_id": "0022601214",
@@ -8852,25 +8852,25 @@
       "beijing_date": "2026-12-08",
       "start_utc": "2026-12-08T01:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "End of 3rd Qtr      ",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612741",
         "name": "Bulls",
         "city": "Chicago",
         "tricode": "CHI",
-        "score": 67
+        "score": 91
       },
       "away": {
         "team_id": "1610612751",
         "name": "Nets",
         "city": "Brooklyn",
         "tricode": "BKN",
-        "score": 98
+        "score": 118
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-08T02:53:15.513Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-08T14:08:17.644Z",
+      "updated_at": "2026-12-08T14:08:17.644Z"
     },
     "0022601215": {
       "game_id": "0022601215",
@@ -8878,25 +8878,25 @@
       "beijing_date": "2026-12-08",
       "start_utc": "2026-12-08T01:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "3rd Qtr             ",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612740",
         "name": "Pelicans",
         "city": "New Orleans",
         "tricode": "NOP",
-        "score": 67
+        "score": 119
       },
       "away": {
         "team_id": "1610612744",
         "name": "Warriors",
         "city": "Golden State",
         "tricode": "GSW",
-        "score": 69
+        "score": 120
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-08T02:53:15.513Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-08T14:08:17.644Z",
+      "updated_at": "2026-12-08T14:08:17.644Z"
     },
     "0022601229": {
       "game_id": "0022601229",
