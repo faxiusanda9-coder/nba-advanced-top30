@@ -3,9 +3,9 @@
   "date": "2026-12-09",
   "timezone": "Asia/Shanghai",
   "game_count": 2,
-  "final_count": 0,
-  "complete": false,
-  "state": "incomplete",
+  "final_count": 2,
+  "complete": true,
+  "state": "complete",
   "games": [
     {
       "game_id": "0022601229",
@@ -13,25 +13,25 @@
       "beijing_date": "2026-12-09",
       "start_utc": "2026-12-09T00:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "2nd Qtr             ",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612737",
         "name": "Hawks",
         "city": "Atlanta",
         "tricode": "ATL",
-        "score": 30
+        "score": 97
       },
       "away": {
         "team_id": "1610612738",
         "name": "Celtics",
         "city": "Boston",
         "tricode": "BOS",
-        "score": 39
+        "score": 111
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-09T00:55:37.710Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-09T12:32:24.857Z",
+      "updated_at": "2026-12-09T12:32:24.857Z"
     },
     {
       "game_id": "0022601230",
@@ -39,26 +39,26 @@
       "beijing_date": "2026-12-09",
       "start_utc": "2026-12-09T02:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "9:30 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612763",
         "name": "Grizzlies",
         "city": "Memphis",
         "tricode": "MEM",
-        "score": null
+        "score": 91
       },
       "away": {
         "team_id": "1610612759",
         "name": "Spurs",
         "city": "San Antonio",
         "tricode": "SAS",
-        "score": null
+        "score": 109
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-08T02:53:15.513Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-09T12:32:24.857Z",
+      "updated_at": "2026-12-09T12:32:24.857Z"
     }
   ],
-  "last_updated_at": "2026-12-09T00:55:37.710Z"
+  "last_updated_at": "2026-12-09T12:32:24.857Z"
 }
