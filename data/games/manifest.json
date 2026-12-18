@@ -10344,25 +10344,25 @@
       "beijing_date": "2026-12-18",
       "start_utc": "2026-12-18T00:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "7:00 pm ET",
+      "status": "live",
+      "status_text": "Q1 6:41",
       "home": {
         "team_id": "1610612754",
         "name": "Pacers",
         "city": "Indiana",
         "tricode": "IND",
-        "score": null
+        "score": 8
       },
       "away": {
         "team_id": "1610612757",
         "name": "Trail Blazers",
         "city": "Portland",
         "tricode": "POR",
-        "score": null
+        "score": 18
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-16T22:58:33.501Z"
+      "updated_at": "2026-12-18T00:21:01.671Z"
     },
     "0022600382": {
       "game_id": "0022600382",
@@ -10370,25 +10370,25 @@
       "beijing_date": "2026-12-18",
       "start_utc": "2026-12-18T00:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "7:00 pm ET",
+      "status": "live",
+      "status_text": "Q1 7:03",
       "home": {
         "team_id": "1610612755",
         "name": "76ers",
         "city": "Philadelphia",
         "tricode": "PHI",
-        "score": null
+        "score": 15
       },
       "away": {
         "team_id": "1610612742",
         "name": "Mavericks",
         "city": "Dallas",
         "tricode": "DAL",
-        "score": null
+        "score": 12
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-16T22:58:33.501Z"
+      "updated_at": "2026-12-18T00:21:01.671Z"
     },
     "0022600383": {
       "game_id": "0022600383",
