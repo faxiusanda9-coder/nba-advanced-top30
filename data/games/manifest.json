@@ -10841,25 +10841,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-20T20:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "3:00 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612751",
         "name": "Nets",
         "city": "Brooklyn",
         "tricode": "BKN",
-        "score": null
+        "score": 105
       },
       "away": {
         "team_id": "1610612764",
         "name": "Wizards",
         "city": "Washington",
         "tricode": "WAS",
-        "score": null
+        "score": 102
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-20T22:42:02.710Z",
+      "updated_at": "2026-12-20T22:42:02.710Z"
     },
     "0022600401": {
       "game_id": "0022600401",
@@ -10867,25 +10867,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-20T20:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "3:30 pm ET",
+      "status": "live",
+      "status_text": "Q4 7:37",
       "home": {
         "team_id": "1610612761",
         "name": "Raptors",
         "city": "Toronto",
         "tricode": "TOR",
-        "score": null
+        "score": 87
       },
       "away": {
         "team_id": "1610612745",
         "name": "Rockets",
         "city": "Houston",
         "tricode": "HOU",
-        "score": null
+        "score": 86
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "updated_at": "2026-12-20T22:42:02.710Z"
     },
     "0022600402": {
       "game_id": "0022600402",
@@ -10893,25 +10893,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-20T21:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "4:00 pm ET",
+      "status": "live",
+      "status_text": "Q3 3:09",
       "home": {
         "team_id": "1610612763",
         "name": "Grizzlies",
         "city": "Memphis",
         "tricode": "MEM",
-        "score": null
+        "score": 74
       },
       "away": {
         "team_id": "1610612756",
         "name": "Suns",
         "city": "Phoenix",
         "tricode": "PHX",
-        "score": null
+        "score": 76
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "updated_at": "2026-12-20T22:42:02.710Z"
     },
     "0022600403": {
       "game_id": "0022600403",
