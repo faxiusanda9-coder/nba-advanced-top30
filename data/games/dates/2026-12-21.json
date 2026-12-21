@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "game_count": 10,
-  "final_count": 1,
+  "final_count": 5,
   "complete": false,
   "state": "incomplete",
   "games": [
@@ -39,25 +39,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-20T20:30:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "Q4 7:37",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612761",
         "name": "Raptors",
         "city": "Toronto",
         "tricode": "TOR",
-        "score": 87
+        "score": 108
       },
       "away": {
         "team_id": "1610612745",
         "name": "Rockets",
         "city": "Houston",
         "tricode": "HOU",
-        "score": 86
+        "score": 106
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-20T22:42:02.710Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-21T01:56:21.046Z",
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600402",
@@ -65,25 +65,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-20T21:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "Q3 3:09",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612763",
         "name": "Grizzlies",
         "city": "Memphis",
         "tricode": "MEM",
-        "score": 74
+        "score": 96
       },
       "away": {
         "team_id": "1610612756",
         "name": "Suns",
         "city": "Phoenix",
         "tricode": "PHX",
-        "score": 76
+        "score": 105
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-20T22:42:02.710Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-21T01:56:21.046Z",
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600403",
@@ -91,25 +91,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-20T23:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "6:00 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612739",
         "name": "Cavaliers",
         "city": "Cleveland",
         "tricode": "CLE",
-        "score": null
+        "score": 119
       },
       "away": {
         "team_id": "1610612762",
         "name": "Jazz",
         "city": "Utah",
         "tricode": "UTA",
-        "score": null
+        "score": 115
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-21T01:56:21.046Z",
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600404",
@@ -117,25 +117,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-20T23:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "6:00 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612748",
         "name": "Heat",
         "city": "Miami",
         "tricode": "MIA",
-        "score": null
+        "score": 119
       },
       "away": {
         "team_id": "1610612758",
         "name": "Kings",
         "city": "Sacramento",
         "tricode": "SAC",
-        "score": null
+        "score": 107
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-21T01:56:21.046Z",
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600405",
@@ -143,25 +143,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-21T00:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "7:00 pm ET",
+      "status": "live",
+      "status_text": "Q4 10:52",
       "home": {
         "team_id": "1610612737",
         "name": "Hawks",
         "city": "Atlanta",
         "tricode": "ATL",
-        "score": null
+        "score": 87
       },
       "away": {
         "team_id": "1610612760",
         "name": "Thunder",
         "city": "Oklahoma City",
         "tricode": "OKC",
-        "score": null
+        "score": 93
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600406",
@@ -169,25 +169,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-21T00:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "7:00 pm ET",
+      "status": "live",
+      "status_text": "Q3 1:19",
       "home": {
         "team_id": "1610612740",
         "name": "Pelicans",
         "city": "New Orleans",
         "tricode": "NOP",
-        "score": null
+        "score": 63
       },
       "away": {
         "team_id": "1610612759",
         "name": "Spurs",
         "city": "San Antonio",
         "tricode": "SAS",
-        "score": null
+        "score": 83
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600407",
@@ -195,25 +195,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-21T01:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "8:00 pm ET",
+      "status": "live",
+      "status_text": "Q2 6:59",
       "home": {
         "team_id": "1610612738",
         "name": "Celtics",
         "city": "Boston",
         "tricode": "BOS",
-        "score": null
+        "score": 47
       },
       "away": {
         "team_id": "1610612765",
         "name": "Pistons",
         "city": "Detroit",
         "tricode": "DET",
-        "score": null
+        "score": 47
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600408",
@@ -221,25 +221,25 @@
       "beijing_date": "2026-12-21",
       "start_utc": "2026-12-21T01:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "8:00 pm ET",
+      "status": "live",
+      "status_text": "Q2 3:55",
       "home": {
         "team_id": "1610612749",
         "name": "Bucks",
         "city": "Milwaukee",
         "tricode": "MIL",
-        "score": null
+        "score": 39
       },
       "away": {
         "team_id": "1610612744",
         "name": "Warriors",
         "city": "Golden State",
         "tricode": "GSW",
-        "score": null
+        "score": 39
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-19T16:50:50.301Z"
+      "updated_at": "2026-12-21T01:56:21.046Z"
     },
     {
       "game_id": "0022600409",
@@ -268,5 +268,5 @@
       "updated_at": "2026-12-19T16:50:50.301Z"
     }
   ],
-  "last_updated_at": "2026-12-20T22:42:02.710Z"
+  "last_updated_at": "2026-12-21T01:56:21.046Z"
 }
