@@ -11834,25 +11834,25 @@
       "beijing_date": "2026-12-26",
       "start_utc": "2026-12-25T17:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "12:00 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612752",
         "name": "Knicks",
         "city": "New York",
         "tricode": "NYK",
-        "score": null
+        "score": 91
       },
       "away": {
         "team_id": "1610612759",
         "name": "Spurs",
         "city": "San Antonio",
         "tricode": "SAS",
-        "score": null
+        "score": 93
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-24T21:12:31.556Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-25T21:28:58.476Z",
+      "updated_at": "2026-12-25T21:28:58.476Z"
     },
     "0022600011": {
       "game_id": "0022600011",
@@ -11860,25 +11860,25 @@
       "beijing_date": "2026-12-26",
       "start_utc": "2026-12-25T19:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "2:30 pm ET",
+      "status": "live",
+      "status_text": "Q3 3:02",
       "home": {
         "team_id": "1610612738",
         "name": "Celtics",
         "city": "Boston",
         "tricode": "BOS",
-        "score": null
+        "score": 89
       },
       "away": {
         "team_id": "1610612748",
         "name": "Heat",
         "city": "Miami",
         "tricode": "MIA",
-        "score": null
+        "score": 49
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-24T21:12:31.556Z"
+      "updated_at": "2026-12-25T21:28:58.476Z"
     },
     "0022600012": {
       "game_id": "0022600012",
