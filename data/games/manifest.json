@@ -11860,25 +11860,25 @@
       "beijing_date": "2026-12-26",
       "start_utc": "2026-12-25T19:30:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "Q3 3:02",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612738",
         "name": "Celtics",
         "city": "Boston",
         "tricode": "BOS",
-        "score": 89
+        "score": 131
       },
       "away": {
         "team_id": "1610612748",
         "name": "Heat",
         "city": "Miami",
         "tricode": "MIA",
-        "score": 49
+        "score": 85
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-25T21:28:58.476Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-26T01:32:19.245Z",
+      "updated_at": "2026-12-26T01:32:19.245Z"
     },
     "0022600012": {
       "game_id": "0022600012",
@@ -11886,25 +11886,25 @@
       "beijing_date": "2026-12-26",
       "start_utc": "2026-12-25T22:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "5:00 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612747",
         "name": "Lakers",
         "city": "Los Angeles",
         "tricode": "LAL",
-        "score": null
+        "score": 104
       },
       "away": {
         "team_id": "1610612755",
         "name": "76ers",
         "city": "Philadelphia",
         "tricode": "PHI",
-        "score": null
+        "score": 126
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-24T21:12:31.556Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-26T01:32:19.245Z",
+      "updated_at": "2026-12-26T01:32:19.245Z"
     },
     "0022600013": {
       "game_id": "0022600013",
@@ -11912,25 +11912,25 @@
       "beijing_date": "2026-12-26",
       "start_utc": "2026-12-26T01:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "8:00 pm ET",
+      "status": "live",
+      "status_text": "Q1 3:31",
       "home": {
         "team_id": "1610612750",
         "name": "Timberwolves",
         "city": "Minnesota",
         "tricode": "MIN",
-        "score": null
+        "score": 20
       },
       "away": {
         "team_id": "1610612760",
         "name": "Thunder",
         "city": "Oklahoma City",
         "tricode": "OKC",
-        "score": null
+        "score": 22
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-24T21:12:31.556Z"
+      "updated_at": "2026-12-26T01:32:19.245Z"
     },
     "0022600014": {
       "game_id": "0022600014",
