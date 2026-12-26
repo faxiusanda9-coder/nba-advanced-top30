@@ -13,25 +13,25 @@
       "beijing_date": "2026-12-27",
       "start_utc": "2026-12-26T18:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "1:00 pm ET",
+      "status": "live",
+      "status_text": "Half",
       "home": {
         "team_id": "1610612764",
         "name": "Wizards",
         "city": "Washington",
         "tricode": "WAS",
-        "score": null
+        "score": 64
       },
       "away": {
         "team_id": "1610612757",
         "name": "Trail Blazers",
         "city": "Portland",
         "tricode": "POR",
-        "score": null
+        "score": 56
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-25T16:24:25.989Z"
+      "updated_at": "2026-12-26T19:20:34.472Z"
     },
     {
       "game_id": "0022600439",
@@ -216,5 +216,5 @@
       "updated_at": "2026-12-25T16:24:25.989Z"
     }
   ],
-  "last_updated_at": "2026-12-25T16:24:25.989Z"
+  "last_updated_at": "2026-12-26T19:20:34.472Z"
 }
