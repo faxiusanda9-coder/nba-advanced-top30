@@ -11912,25 +11912,25 @@
       "beijing_date": "2026-12-26",
       "start_utc": "2026-12-26T01:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "Q1 3:31",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612750",
         "name": "Timberwolves",
         "city": "Minnesota",
         "tricode": "MIN",
-        "score": 20
+        "score": 107
       },
       "away": {
         "team_id": "1610612760",
         "name": "Thunder",
         "city": "Oklahoma City",
         "tricode": "OKC",
-        "score": 22
+        "score": 114
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-26T01:32:19.245Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-26T07:43:26.064Z",
+      "updated_at": "2026-12-26T07:43:26.064Z"
     },
     "0022600014": {
       "game_id": "0022600014",
@@ -11938,25 +11938,25 @@
       "beijing_date": "2026-12-26",
       "start_utc": "2026-12-26T03:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "10:30 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612744",
         "name": "Warriors",
         "city": "Golden State",
         "tricode": "GSW",
-        "score": null
+        "score": 108
       },
       "away": {
         "team_id": "1610612743",
         "name": "Nuggets",
         "city": "Denver",
         "tricode": "DEN",
-        "score": null
+        "score": 116
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-24T21:12:31.556Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-26T07:43:26.064Z",
+      "updated_at": "2026-12-26T07:43:26.064Z"
     },
     "0022600438": {
       "game_id": "0022600438",
