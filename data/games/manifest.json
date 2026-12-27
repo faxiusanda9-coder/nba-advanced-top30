@@ -12174,25 +12174,25 @@
       "beijing_date": "2026-12-28",
       "start_utc": "2026-12-27T20:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "3:30 pm ET",
+      "status": "live",
+      "status_text": "Q1 5:33",
       "home": {
         "team_id": "1610612745",
         "name": "Rockets",
         "city": "Houston",
         "tricode": "HOU",
-        "score": null
+        "score": 14
       },
       "away": {
         "team_id": "1610612760",
         "name": "Thunder",
         "city": "Oklahoma City",
         "tricode": "OKC",
-        "score": null
+        "score": 19
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-26T19:20:34.472Z"
+      "updated_at": "2026-12-27T20:54:42.313Z"
     },
     "0022600447": {
       "game_id": "0022600447",
