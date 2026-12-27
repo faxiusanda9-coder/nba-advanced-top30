@@ -12069,25 +12069,25 @@
       "beijing_date": "2026-12-27",
       "start_utc": "2026-12-27T00:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "Q4 2:17",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612753",
         "name": "Magic",
         "city": "Orlando",
         "tricode": "ORL",
-        "score": 88
+        "score": 94
       },
       "away": {
         "team_id": "1610612761",
         "name": "Raptors",
         "city": "Toronto",
         "tricode": "TOR",
-        "score": 82
+        "score": 84
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-27T02:23:23.758Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-27T09:18:07.931Z",
+      "updated_at": "2026-12-27T09:18:07.931Z"
     },
     "0022600443": {
       "game_id": "0022600443",
@@ -12095,25 +12095,25 @@
       "beijing_date": "2026-12-27",
       "start_utc": "2026-12-27T01:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "Half",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612741",
         "name": "Bulls",
         "city": "Chicago",
         "tricode": "CHI",
-        "score": 58
+        "score": 106
       },
       "away": {
         "team_id": "1610612765",
         "name": "Pistons",
         "city": "Detroit",
         "tricode": "DET",
-        "score": 63
+        "score": 115
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-27T02:23:23.758Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-27T09:18:07.931Z",
+      "updated_at": "2026-12-27T09:18:07.931Z"
     },
     "0022600444": {
       "game_id": "0022600444",
@@ -12121,25 +12121,25 @@
       "beijing_date": "2026-12-27",
       "start_utc": "2026-12-27T01:00:00.000Z",
       "game_type": "regular",
-      "status": "live",
-      "status_text": "Half",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612742",
         "name": "Mavericks",
         "city": "Dallas",
         "tricode": "DAL",
-        "score": 52
+        "score": 117
       },
       "away": {
         "team_id": "1610612756",
         "name": "Suns",
         "city": "Phoenix",
         "tricode": "PHX",
-        "score": 55
+        "score": 109
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-27T02:23:23.758Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-27T09:18:07.931Z",
+      "updated_at": "2026-12-27T09:18:07.931Z"
     },
     "0022600445": {
       "game_id": "0022600445",
@@ -12147,25 +12147,25 @@
       "beijing_date": "2026-12-27",
       "start_utc": "2026-12-27T03:30:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "10:30 pm ET",
+      "status": "final",
+      "status_text": "Final",
       "home": {
         "team_id": "1610612746",
         "name": "Clippers",
         "city": "LA",
         "tricode": "LAC",
-        "score": null
+        "score": 100
       },
       "away": {
         "team_id": "1610612763",
         "name": "Grizzlies",
         "city": "Memphis",
         "tricode": "MEM",
-        "score": null
+        "score": 122
       },
-      "boxscore_state": "not_due",
-      "boxscore_fetched_at": null,
-      "updated_at": "2026-12-25T16:24:25.989Z"
+      "boxscore_state": "complete",
+      "boxscore_fetched_at": "2026-12-27T09:18:07.931Z",
+      "updated_at": "2026-12-27T09:18:07.931Z"
     },
     "0022600446": {
       "game_id": "0022600446",
