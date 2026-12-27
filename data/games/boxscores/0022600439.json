@@ -26,7 +26,7 @@
             "points": 22,
             "rebounds": 14,
             "assists": 4,
-            "steals": 2,
+            "steals": 3,
             "blocks": 0,
             "field_goals_made": 10,
             "field_goals_attempted": 16,
@@ -41,7 +41,7 @@
             "plus_minus": -5
           },
           "gmsc": {
-            "value": 24.4,
+            "value": 25.4,
             "status": "calculated",
             "formula_version": "hollinger-game-score-v1"
           }
@@ -58,7 +58,7 @@
             "points": 19,
             "rebounds": 2,
             "assists": 0,
-            "steals": 2,
+            "steals": 1,
             "blocks": 0,
             "field_goals_made": 7,
             "field_goals_attempted": 12,
@@ -73,7 +73,7 @@
             "plus_minus": 1
           },
           "gmsc": {
-            "value": 14.8,
+            "value": 13.8,
             "status": "calculated",
             "formula_version": "hollinger-game-score-v1"
           }
@@ -120,10 +120,10 @@
           "minutes": "30:39",
           "stats": {
             "points": 12,
-            "rebounds": 3,
+            "rebounds": 4,
             "assists": 4,
             "steals": 2,
-            "blocks": 1,
+            "blocks": 2,
             "field_goals_made": 4,
             "field_goals_attempted": 15,
             "three_pointers_made": 1,
@@ -131,13 +131,13 @@
             "free_throws_made": 3,
             "free_throws_attempted": 4,
             "offensive_rebounds": 0,
-            "defensive_rebounds": 3,
+            "defensive_rebounds": 4,
             "turnovers": 0,
             "personal_fouls": 1,
             "plus_minus": 2
           },
           "gmsc": {
-            "value": 8.7,
+            "value": 9.7,
             "status": "calculated",
             "formula_version": "hollinger-game-score-v1"
           }
@@ -838,7 +838,7 @@
             "steals": 0,
             "blocks": 1,
             "field_goals_made": 1,
-            "field_goals_attempted": 7,
+            "field_goals_attempted": 8,
             "three_pointers_made": 1,
             "three_pointers_attempted": 3,
             "free_throws_made": 0,
@@ -850,7 +850,7 @@
             "plus_minus": 6
           },
           "gmsc": {
-            "value": -2,
+            "value": -2.7,
             "status": "calculated",
             "formula_version": "hollinger-game-score-v1"
           }
@@ -1182,7 +1182,7 @@
   "source": {
     "provider": "NBA CDN LiveData",
     "url": "https://cdn.nba.com/static/json/liveData/boxscore/boxscore_0022600439.json",
-    "fetched_at": "2026-12-26T22:57:34.799Z"
+    "fetched_at": "2026-12-27T02:23:23.758Z"
   },
   "completeness": {
     "status": "complete",
