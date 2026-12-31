@@ -13,25 +13,25 @@
       "beijing_date": "2026-12-31",
       "start_utc": "2026-12-31T00:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "7:00 pm ET",
+      "status": "live",
+      "status_text": "Q1 1:20",
       "home": {
         "team_id": "1610612765",
         "name": "Pistons",
         "city": "Detroit",
         "tricode": "DET",
-        "score": null
+        "score": 29
       },
       "away": {
         "team_id": "1610612740",
         "name": "Pelicans",
         "city": "New Orleans",
         "tricode": "NOP",
-        "score": null
+        "score": 20
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-29T17:49:26.152Z"
+      "updated_at": "2026-12-31T00:36:29.681Z"
     },
     {
       "game_id": "0022600472",
@@ -164,5 +164,5 @@
       "updated_at": "2026-12-29T17:49:26.152Z"
     }
   ],
-  "last_updated_at": "2026-12-29T17:49:26.152Z"
+  "last_updated_at": "2026-12-31T00:36:29.681Z"
 }
