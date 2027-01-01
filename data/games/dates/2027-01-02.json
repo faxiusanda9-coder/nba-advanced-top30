@@ -13,25 +13,25 @@
       "beijing_date": "2027-01-02",
       "start_utc": "2027-01-01T22:00:00.000Z",
       "game_type": "regular",
-      "status": "scheduled",
-      "status_text": "5:00 pm ET",
+      "status": "live",
+      "status_text": "Q4 9:36",
       "home": {
         "team_id": "1610612764",
         "name": "Wizards",
         "city": "Washington",
         "tricode": "WAS",
-        "score": null
+        "score": 78
       },
       "away": {
         "team_id": "1610612759",
         "name": "Spurs",
         "city": "San Antonio",
         "tricode": "SAS",
-        "score": null
+        "score": 109
       },
       "boxscore_state": "not_due",
       "boxscore_fetched_at": null,
-      "updated_at": "2026-12-31T21:47:09.120Z"
+      "updated_at": "2027-01-01T23:59:21.354Z"
     },
     {
       "game_id": "0022600487",
@@ -164,5 +164,5 @@
       "updated_at": "2026-12-31T21:47:09.120Z"
     }
   ],
-  "last_updated_at": "2026-12-31T21:47:09.120Z"
+  "last_updated_at": "2027-01-01T23:59:21.354Z"
 }
